@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shlokam</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <h1>Shlokam</h1>
+        <p class="subtitle">Sanskrit Wisdom</p>
+      </header>
+
+      <main class="content">
+        <div class="shlok-card">
+          <div class="shlok-text" id="shlokDevanagari">यतो वा इमानि</div>
+          <div class="shlok-english" id="shlokEnglish">
+            From which all beings are born, by which they live, and into which
+            they return.
+          </div>
+
+          <div class="shlok-source" id="shlokSource">—</div>
+        </div>
+
+        <div class="action-buttons">
+          <button
+            id="favoriteBtn"
+            class="btn btn-favorite"
+            title="Add to favorites"
+          >
+            <span class="heart-icon">♡</span>
+          </button>
+          <button id="newBtn" class="btn btn-secondary">New</button>
+          <button id="nextBtn" class="btn btn-primary">Next</button>
+        </div>
+      </main>
+
+      <section class="favorites-section">
+        <h2>Favorites</h2>
+        <div class="favorites-list" id="favoritesList"></div>
+      </section>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
