@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Shlokam",
+  "name": "Shlokam - Bhagavad Gita Daily Wisdom",
   "description": "Bhagavad Gita Daily Wisdom",
   "version": "1.0",
   "permissions": ["storage"],

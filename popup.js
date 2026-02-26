@@ -6,7 +6,7 @@ const shlokDevanagariEl = document.getElementById("shlokDevanagari");
 const shlokEnglishEl = document.getElementById("shlokEnglish");
 const shlokSourceEl = document.getElementById("shlokSource");
 const favoriteBtn = document.getElementById("favoriteBtn");
-const   = document.getElementById("nextBtn");
+const nextBtn = document.getElementById("nextBtn");
 const newBtn = document.getElementById("newBtn");
 const favoritesList = document.getElementById("favoritesList");
 let favoritesSection; // Will be set after DOM load
